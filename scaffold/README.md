@@ -13,6 +13,16 @@
 
 ## UI 前端
 
+### UI 前端三层参考总览（2026-12-09 整理）
+
+按做页面时从骨架到细节的顺序归类，只保留当前主力使用的三层参考：
+
+| 层级 | 解决什么问题 | 当前收录资产 | 入口 |
+| --- | --- | --- | --- |
+| 第 1 层：整站构图与审美 | 先定页面风格、版式与分区结构 | Framesbase 701 份设计素材库（349 整页/首屏、91 模块、43 应用界面、218 动态背景、6 外链项目，已按 31 种组件归档）＋ 4 个在线视觉灵感站（Framer / Curated / Landing Love / Godly） | [设计素材库](design-library/README.md) · [素材目录](design-library/INDEX.md) · [灵感站清单](#个人网站与作品集视觉参考2026-10-13) |
+| 第 2 层：带源码区块与整站模板 | 复用成熟布局结构与实现做法（付费源码只借做法重写，不整段复制进公开站） | ReactBits Pro 158 个页面区块（21 类）＋ 101 个 Tailwind 组件 ＋ 10 套整站模板（`ai-app` / `ai-saas` / `saas` / `minimal` / `agency` / `finance` / `security` / `shader` / `wireframe` / `8-bit`） | [库外参考：ReactBits](design-library/references.md#带源码的区块与整站模板reactbits-preview--reactbits-templates) |
+| 第 3 层：动效与微交互 | 给关键按钮、上传、菜单、出场效果加交互质感 | **Motion by DesignBookmark**（微交互控件＋一键复制 Claude/Codex 提示词）＋ **Motion Prompt**（168 个开源动效，MIT）＋ Apple 风格动效提示词线索 | [库外参考：动效与微交互](design-library/references.md#动效与微交互) |
+
 ### 个人设计素材库
 
 **名称**：个人设计素材库
@@ -22,6 +32,14 @@
 **链接**：[前端设计参考库](design-library/README.md)
 
 设计库的 701 份是混合参考资料，不是 701 份现成源码；具体交付类型与源码快照见设计库说明。
+
+### Motion by DesignBookmark（2026-12-09）
+
+- **链接**：[Motion by DesignBookmark](https://designbookmark.com/motion)
+- **用途**：给 Vibe Coding / AI 编程补充高频微交互控件动效（如 `File drop` 文件拖放、`Command button` 指令按钮、`Morph island` 灵动岛、`Goo menu` 流体菜单、AI 流式/思考状态等）。
+- **特点**：支持浏览器在线交互预览，每个组件直接提供 **`Claude`**、**`Codex`** 专用提示词复制按钮与 **`Copy code`**，复制提示词给 AI Agent 即可贴合当前项目的配色、字体与圆角实现同类动效。
+- **来源**：微信视频号「AkringAI · 合集 VibeCoding 第 65 集」，2026-12-09 用户要求归档保存。
+- **状态**：已核验官网链接可直开，同步记入[库外参考](design-library/references.md#动效与微交互)；尚未在真实项目中逐项实测落地效果。
 
 ### 个人网站与作品集视觉参考（2026-10-13）
 

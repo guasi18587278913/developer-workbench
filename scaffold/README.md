@@ -23,6 +23,17 @@
 | 第 2 层：带源码区块与整站模板 | 复用成熟布局结构与实现做法（付费源码只借做法重写，不整段复制进公开站） | ReactBits Pro 158 个页面区块（21 类）＋ 101 个 Tailwind 组件 ＋ 10 套整站模板（`ai-app` / `ai-saas` / `saas` / `minimal` / `agency` / `finance` / `security` / `shader` / `wireframe` / `8-bit`） | [库外参考：ReactBits](design-library/references.md#带源码的区块与整站模板reactbits-preview--reactbits-templates) |
 | 第 3 层：动效与微交互 | 给关键按钮、上传、菜单、出场效果加交互质感 | **Motion by DesignBookmark**（微交互控件＋一键复制 Claude/Codex 提示词）＋ **Motion Prompt**（168 个开源动效，MIT）＋ Apple 风格动效提示词线索 | [库外参考：动效与微交互](design-library/references.md#动效与微交互) |
 
+**动工前校准**：参考选好、代码还没写时，先用 [TasteLab](tools/tastelab/README.md) 把草图、文案、动效发到本地画布，人批改完再写生产代码。
+
+### TasteLab 画布批改（2026-12-18）
+
+- **内容**：[TasteLab 使用说明](tools/tastelab/README.md)（安装、Claude Code / Codex / Antigravity 接入、多会话共享、提示词）。
+- **项目**：[PostHog/tastelab](https://github.com/PostHog/tastelab)。
+- **用途**：AI 写生产代码前，先把 HTML 草图、文案变体、选择题发到本地网页画布；人在图上打分、点字改、画板画，结构化反馈回给 AI 再动工。
+- **衔接**：方向未定的新页面、改版换骨、文案、动效选型时用；已跑起来的页面修细节，直接真浏览器截图更快。
+- **来源**：2026-12-17 资讯日报第 7 条，2026-12-18 用户要求沉淀进前端工作流并安装到本机。
+- **状态**：v0.1.0 已装到本机并接入三个 Agent，MCP 握手实测通过；尚未在真实项目中跑完整一轮批改。
+
 ### 个人设计素材库
 
 **名称**：个人设计素材库
